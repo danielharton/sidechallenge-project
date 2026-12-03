@@ -1822,7 +1822,8 @@
     async function loadFiles(fileList) {
       const scenarios = [];
 
-      for (const file of fileList) {
+      // Copy first: the caller clears the input, which empties the live FileList.
+      for (const file of Array.from(fileList)) {
         if (!file.name.toLowerCase().endsWith(".json")) continue;
 
         try {
