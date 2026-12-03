@@ -118,5 +118,5 @@ python evaluate.py data/my_tests data/my_tests_expected.csv --no-model
 | | Main contributions |
 |---|---|
 | **Andrei Neagu** ([@NeaguAndrei23](https://github.com/NeaguAndrei23)) | Model training and calibration, synthetic data, detection rules, evaluation |
-| **David** | Web app and dashboard, user-facing warnings |
+| **David**(https://github.com/LitescuDavidAdrian) | Web app and dashboard, user-facing warnings |
 | **Daniel Harton** ([@danielharton](https://github.com/danielharton)) | Android companion app (notification listener, overlay, WhatsApp network block, backend client), chat simulator, test scenarios |
